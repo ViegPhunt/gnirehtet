@@ -1,1 +1,5 @@
-include ':app', ':relay-java', ':relay-rust'
+// Modified to build the Gnirehtet Connect client.
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+rootProject.name = 'GnirehtetConnect'
+include ':app'
